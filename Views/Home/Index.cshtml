@@ -1,0 +1,879 @@
+﻿@using PovnaChashaLanding.Models
+@model OrderRequest
+@{
+    ViewData["Title"] = "Доставка питної води по Одесі — Повна Чаша";
+}
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section id="top" class="hero">
+
+    <div class="container hero-grid">
+
+        <!-- ЛЕВАЯ ЧАСТЬ -->
+        <div class="hero-copy">
+
+            <div class="eyebrow">
+                ПОВНА ЧАША
+            </div>
+
+            <h1>
+                Найшвидша доставка питної
+                <br />
+               води <span>по Одесі</span>
+            </h1>
+
+            <p>
+           
+                Чиста питна вода — швидко та прямо до ваших дверей.
+            </p>
+
+            <a class="cta" href="#order">
+                Замовити воду
+                <b>→</b>
+            </a>
+
+        </div>
+
+
+        <!-- ПРАВАЯ ЧАСТЬ -->
+        <!-- Здесь только отдельная PNG бутылки -->
+        <div class="hero-art" aria-hidden="true">
+
+            @* <img src="~/images/bottle3.png" *@
+            <img src="~/images/bottle55.png"
+                 alt="Питна вода «Повна Чаша» у бутлі 18,9 л з доставкою по Одесі" />
+
+        </div>
+
+    </div>
+
+    <!-- Декоративная нижняя волна -->
+    <div class="wave"></div>
+
+</section>
+
+
+<!-- =========================
+     ПЕРЕВАГИ
+========================= -->
+
+<section class="benefits">
+    <div class="container">
+        <div class="benefits-grid">
+
+           
+
+            <div class="benefit-card">
+                <div class="benefit-icon">  <b>◷ Без вихідних</b></div>
+              
+                <span>Працюємо щодня </span>
+                <span>з 08:00 до 20:00</span>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <b>
+                        <img src="/images/carIcon.png" alt="Швидка доставка">
+                        Доставка
+                    </b>
+                </div>
+
+                <span>Доставляємо воду швидко та у зручний для вас час.</span>
+            </div>
+         @*    <div class="benefit-card">
+               
+                      <div class="benefit-icon">
+                    <b>
+                        <img src="~/images/bottle-icon.png" alt="">
+                   
+                        від 2
+                    </b>
+                    </div>
+               
+          
+                <span>бутлів у замовленні</span>
+            </div> *@
+
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <b>✓ Якість</b>
+                </div>
+
+                <span>Наша продукція відповідає вимогам якості та безпеки України.</span>
+            </div>
+
+            <div class="benefit-card">
+                <div class="benefit-icon">  <b>💧18,9 л</b></div>
+              
+                <span>Зручний формат бутлів</span>
+                <span></span>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+
+<!-- ВОДА -->
+<section id="water" class="water-section">
+
+    <div class="container">
+
+        <div class="water-main">
+
+            <!-- Бутлі -->
+            <div class="water-photo">
+
+                <img src="~/images/production33.png"
+                     alt="Питна вода «Повна Чаша» 18,9 л" />
+
+            </div>
+
+
+            <!-- Інформація -->
+            <div class="water-info">
+
+                <div class="water-label">
+                    ПИТНА ВОДА 18,9 Л
+                </div>
+
+                <h2>
+                    Чиста питна вода
+                </h2>
+
+                <p>
+                    Чиста питна вода «Повна Чаша» — для дому,
+                    офісу та бізнесу. Вода розливається на сучасному
+                    обладнанні з дотриманням необхідних гігієнічних
+                    та екологічних норм.
+                </p>
+
+                <p>
+                    <strong>Безкоштовна доставка по Одесі.</strong>
+                    Мінімальне замовлення — від 2 бутлів.
+                    Якщо у вас немає власної тари — її вартість
+                    становить <strong>300 грн за бутель.</strong>
+                </p>
+
+                <a class="cta" href="#order">
+                    Замовити воду
+                    <b>→</b>
+                </a>
+            </div>
+
+        </div>
+
+
+        <!-- Склад води -->
+        <div class="water-composition">
+
+            <div class="water-composition-title">
+
+                @* <div class="water-drop">
+                    💧
+                </div> *@
+
+                <div>
+                    <h3>Склад води</h3>
+                    <p>Основні показники</p>
+                </div>
+
+            </div>
+
+
+            <div class="water-composition-grid">
+
+                <div class="water-composition-item">
+                    <span>Калій</span>
+                    <strong>1,0–2,0 мг/л</strong>
+                </div>
+
+                <div class="water-composition-item">
+                    <span>Кальцій</span>
+                    <strong>10,0–25,0 мг/л</strong>
+                </div>
+
+                <div class="water-composition-item">
+                    <span>Магній</span>
+                    <strong>5,0–15,0 мг/л</strong>
+                </div>
+
+                <div class="water-composition-item">
+                    <span>Натрій</span>
+                    <strong>15–25 мг/л</strong>
+                </div>
+
+                <div class="water-composition-item">
+                    <span>Фтор</span>
+                    <strong>0,1–0,2 мг/л</strong>
+                </div>
+
+                <div class="water-composition-item">
+                    <span>Сухий залишок</span>
+                    <strong>100–200 мг/л</strong>
+                </div>
+
+                <div class="water-composition-item">
+                    <span>Загальна жорсткість</span>
+                    <strong>0,5–1,5</strong>
+                </div>
+
+                <div class="water-composition-item">
+                    <span>Загальна лужність</span>
+                    <strong>0,5–1,5</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+
+<!-- =========================
+     ДОСТАВКА / ЯК ЗАМОВИТИ
+========================= -->
+
+<section id="delivery" class="section steps-section">
+
+    <div class="container">
+
+        <div class="section-head">
+
+            <div class="eyebrow blue">
+                ПРОСТО ЗАМОВИТИ
+            </div>
+
+            <h2>
+                Як отримати воду?
+            </h2>
+
+        </div>
+
+
+        <div class="steps">
+
+            <!-- 01 -->
+            <div class="step-card">
+
+                <em>01</em>
+
+                <h3>
+                    Залиште заявку
+                </h3>
+
+                <p>
+                    Заповніть та надішліть форму.
+                </p>
+
+            </div>
+
+
+            <!-- 02 -->
+            <div class="step-card">
+
+                <em>02</em>
+
+                <h3>
+                    Підтвердження
+                </h3>
+
+                <p>
+                    Ми підтвердимо отримання вашої заявки.
+                </p>
+
+            </div>
+
+
+            <!-- 03 -->
+            <div class="step-card">
+
+                <em>03</em>
+
+                <h3>
+                    Отримайте воду
+                </h3>
+
+                <p>
+                    Привеземо замовлення
+                    до ваших дверей.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     ДЛЯ БІЗНЕСУ
+========================= -->
+
+<section id="business" class="business section">
+
+    <div class="container business-grid">
+
+        <!-- Основна інформація -->
+        <div class="business-content">
+
+            <div class="eyebrow blue">
+                ДЛЯ БІЗНЕСУ
+            </div>
+
+            <h2>
+                Вода для офісу
+                <br />
+                та бізнесу
+            </h2>
+
+            <p>
+                «Повна Чаша» пропонує підприємствам,
+                заводам, офісам, магазинам, салонам
+                та іншим організаціям зручні умови
+                постачання питної води.
+            </p>
+
+          @*   <p>
+               Доставка
+                здійснюються у зручний для вас час
+                та за погодженою схемою.
+            </p>
+
+            <p>
+                Можливий <strong>
+                    готівковий та безготівковий
+                    розрахунок
+                </strong>.
+            </p> *@
+
+        </div>
+
+
+        <!-- Умови для бізнесу -->
+        <div class="business-details">
+
+           @*  <div class="business-card">
+
+                <div class="business-icon">
+                    ✓
+                </div>
+
+                <div>
+                    <strong>
+                        Знижки від 5 бутлів
+                    </strong>
+
+                    <span>
+                        Спеціальні умови для
+                        одноразових замовлень від 5 бутлів.
+                    </span>
+                </div>
+
+            </div> *@
+
+
+            <div class="business-card">
+
+                <div class="business-icon">
+                    ✓
+                </div>
+
+                <div>
+                    <strong>
+                        Зручна доставка
+                    </strong>
+
+                    <span>
+                        Узгодимо зручний для вас
+                        час та схему доставки.
+                    </span>
+                </div>
+
+            </div>
+
+
+            <div class="business-card">
+
+                <div class="business-icon">
+                    ✓
+                </div>
+
+                <div>
+                    <strong>
+                        Готівковий або безготівковий розрахунок
+                    </strong>
+
+                    <span>
+                        Доступні різні способи оплати
+                        відповідно до ваших потреб.
+                    </span>
+                </div>
+
+            </div>
+
+
+            <div class="business-card">
+
+                <div class="business-icon">
+                    ✓
+                </div>
+
+                <div>
+                    <strong>
+                        Платник ПДВ
+                    </strong>
+
+                    <span>
+                        Компанія є платником ПДВ.
+                    </span>
+                </div>
+
+            </div>
+
+
+            <div class="business-contact">
+
+                <div class="business-contact-text">
+                    <span>
+                        Потрібні детальні умови?
+                    </span>
+
+                    <a href="tel:0668826664" class="business-phone">
+                        066 882 66 64
+                    </a>
+                </div>
+
+                <a href="tel:0668826664" class="call-button">
+                    Зателефонувати
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     ЗАМОВЛЕННЯ
+========================= -->
+
+<section class="order-section">
+
+    <div class="container order-grid" id="order">
+
+        <!-- Текст -->
+        <div class="order-info">
+
+            <div class="eyebrow">
+                ЗАМОВЛЕННЯ
+            </div>
+
+            <h2>
+                Замовте воду зараз
+            </h2>
+
+          
+
+            <div class="order-note">
+
+                @* <strong>
+                    Вартість води — 170 грн за бутель.
+                </strong>
+ *@
+             
+
+                Мінімальне замовлення — 2 бутлі.
+
+               @*  <br />
+
+                Доставка по Одесі — безкоштовна. *@
+
+            </div>
+
+
+            @if (TempData["Success"] != null)
+            {
+                <div class="success">
+                    @TempData["Success"]
+                </div>
+            }
+
+        </div>
+
+
+        <!-- Форма -->
+        <form asp-action="Order"
+              method="post"
+              class="form"
+              id="orderForm">
+
+            @Html.AntiForgeryToken()
+            @if (!ViewData.ModelState.IsValid)
+            {
+                <div class="form-validation-summary">
+                    Будь ласка, перевірте дані та виправте помилки.
+                </div>
+            }
+
+            <!-- Ім'я -->
+            <div class="form-row">
+
+                <!-- Ім'я -->
+                <div class="form-group">
+
+                    <label asp-for="Name">
+                        Ваше ім’я
+                    </label>
+
+                    <input asp-for="Name"
+                           id="name"
+                           type="text"
+                           placeholder="Ваше ім’я" />
+
+                    <span asp-validation-for="Name"
+                          class="field-error">
+                    </span>
+
+                </div>
+
+
+                <!-- Телефон -->
+                <div class="form-group">
+
+                    <label asp-for="Phone">
+                        Номер телефону
+                    </label>
+
+                    <input asp-for="Phone"
+                           id="phone"
+                           type="tel"
+                           inputmode="tel"
+                           placeholder="+380 XX XXX XX XX" />
+
+                    <span asp-validation-for="Phone"
+                          class="field-error">
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- Адреса -->
+            <!-- Населений пункт -->
+            <!-- City + Street + House -->
+            <div class="form-row address-row">
+
+                <div class="form-group">
+                    <label asp-for="City">Населений пункт</label>
+                    <input asp-for="City"
+                           id="city"
+                           type="text"
+                           value="Одеса"
+                           placeholder="Місто" />
+                    <span asp-validation-for="City" class="field-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label asp-for="Street">Вулиця</label>
+                    <input asp-for="Street"
+                           id="street"
+                           type="text"
+                           placeholder="Вкажіть вулицю" />
+                    <span asp-validation-for="Street" class="field-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label asp-for="House">Будинок</label>
+                    <input asp-for="House"
+                           id="house"
+                           type="text"
+                           placeholder="вкажіть номер будинку" />
+                    <span asp-validation-for="House" class="field-error"></span>
+                </div>
+
+            </div>
+
+            <!-- Тип житла + квартира + під'їзд + поверх -->
+            <div class="form-row property-details-row">
+
+                <div class="form-group property-type">
+                    <label asp-for="PropertyType">
+                        Тип житла
+                    </label>
+
+                    <select asp-for="PropertyType"
+                            id="propertyType"
+                            class="form-select">
+
+                        <option value="Квартира">
+                            Квартира
+                        </option>
+
+                        <option value="Приватний будинок">
+                            Приватний будинок
+                        </option>
+
+                    </select>
+
+                    <span asp-validation-for="PropertyType"
+                          class="field-error">
+                    </span>
+                </div>
+
+                <div class="form-group" id="apartmentField">
+                    <label asp-for="Apartment">№ квартири</label>
+
+                    <input asp-for="Apartment"
+                           id="apartment"
+                           type="text"
+                           placeholder="вкажіть № квартири" />
+
+                    <span asp-validation-for="Apartment" class="field-error"></span>
+                </div>
+
+
+                <div class="form-group" id="entranceField">
+                    <label asp-for="Entrance">Під'їзд</label>
+
+                    <select asp-for="Entrance"
+                            id="entrance"
+                            class="form-select">
+
+                        <option value="">Оберіть під'їзд</option>
+
+                        @for (int i = 1; i <= 10; i++)
+                        {
+                            <option value="@i">@i</option>
+                        }
+
+                    </select>
+
+                    <span asp-validation-for="Entrance" class="field-error"></span>
+                </div>
+
+
+
+                <div class="form-group" id="floorField">
+                    <label asp-for="Floor">Поверх</label>
+
+                    <select asp-for="Floor"
+                            id="floor"
+                            class="form-select">
+
+                        <option value="">Оберіть поверх</option>
+
+                        @for (int i = 0; i <= 27; i++)
+                        {
+                            <option value="@i">@i</option>
+                        }
+
+                    </select>
+
+                    <span asp-validation-for="Floor" class="field-error"></span>
+                </div>
+
+            </div>
+          
+
+
+            <!-- Кількість -->
+            <div class="quantity-total-row">
+
+                <!-- Кількість -->
+                <div class="quantity-block">
+
+                    <label>
+                        Кількість бутлів
+                    </label>
+
+                    <div class="quantity-row">
+
+                        <button type="button"
+                                class="quantity-button"
+                                id="minusButton">
+                            −
+                        </button>
+
+                        <span id="quantityDisplay"
+                              class="quantity-display">
+                            2
+                        </span>
+
+                        <button type="button"
+                                class="quantity-button"
+                                id="plusButton">
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Сума -->
+                <div class="order-total">
+
+                    <span>
+                        До сплати:
+                    </span>
+
+                    <strong>
+                        <span id="totalPrice">340</span> грн
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <input asp-for="Quantity"
+                   id="quantity"
+                   type="hidden"
+                   value="2" />
+
+            <span asp-validation-for="Quantity"
+                  class="field-error">
+            </span>
+
+
+         @*    <!-- Сума -->
+            <div class="order-total">
+
+                <span>
+                    До сплати:
+                </span>
+
+                <strong>
+                    <span id="totalPrice">340</span> грн
+                </strong>
+
+            </div> *@
+
+
+            <!-- Коментар -->
+            <div class="form-group">
+
+                <label asp-for="Comment">
+                    Коментар до замовлення
+                </label>
+
+                <textarea asp-for="Comment"
+                          id="comment"
+                          rows="3"
+                          placeholder="Наприклад: поверх, код домофона, зручний час доставки"></textarea>
+
+                <span asp-validation-for="Comment"
+                      class="field-error">
+                </span>
+
+            </div>
+
+
+            <div class="privacy-consent">
+                <label>
+                    <input type="checkbox"
+                           id="privacyConsent"
+                           name="PrivacyConsent"
+                           checked
+                           required />
+
+                    <span>
+                        Я ознайомлений(а) з
+                        <a href="/Home/Privacy" target="_blank">
+                            Політикою конфіденційності та умовами використання
+                        </a>
+                    </span>
+                </label>
+            </div>
+            <!-- Кнопка -->
+            <button class="cta"
+                    type="submit">
+
+                Замовити воду
+
+                <b>→</b>
+
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     КОНТАКТИ
+========================= -->
+
+<section id="contacts" class="contacts section">
+
+    <div class="container contacts-grid">
+
+        <div>
+
+            <div class="eyebrow blue">
+                КОНТАКТИ
+            </div>
+
+            <h2>
+                Замовляйте воду
+                по Одесі
+            </h2>
+
+            <p>
+                Телефонуйте або залишайте заявку на доставку.
+            </p>
+
+
+        </div>
+
+
+        <div class="contact-phone">
+
+            <span>
+                Телефон
+            </span>
+
+            <a href="tel:0800336121">
+                0 800 33 61 21
+            </a>
+            <br />
+               <a href="tel:+380668826664">
+                066 882 66 64
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+@* <a href="#navbar" class="scroll-to-top" aria-label="На початок сторінки">
+    ↑
+</a> *@
+
+<script src="~/js/order.js" asp-append-version="true"></script>
+<script src="~/js/analytics.js" asp-append-version="true"></script>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
+    
